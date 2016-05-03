@@ -11,3 +11,6 @@ Page analyzers
 - Image mimetypes match extensions
 - Alt texts in case if images are links
 - Scan for rel="nofollow"
+
+Configuration
+- Make configurable which summaries and analyzers are shown on the dashboard

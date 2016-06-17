@@ -11,6 +11,9 @@ Page analyzers
 - Image mimetypes match extensions
 - Alt texts in case if images are links
 - ~~Scan for rel="nofollow"~~
+- Pagespeed analyzer
+ - Gzip analyzer should be part of this
+ - Deflate analyzer
 
 Configuration
 - Make configurable which summaries and analyzers are shown on the dashboard

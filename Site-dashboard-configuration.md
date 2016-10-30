@@ -1,4 +1,4 @@
-# RankOne Site Dashboard
+## RankOne Site Dashboard
 After installing the package and doing a refresh. You'll see a new dashboard has appeared in the content section of your Umbraco backend. 
 
 If you want to use the dashboard view, simply click "Initialize". This will create a new database table with cached seo data from your website.

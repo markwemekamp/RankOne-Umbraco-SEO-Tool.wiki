@@ -8,4 +8,3 @@ Welcome to the RankOne-Umbraco-SEO-Tool wiki!
 
 [Add SEO fields to documenttypes](https://github.com/markwemekamp/RankOne-Umbraco-SEO-Tool/wiki/4.-Add-SEO-fields-to-a-doctype)
 
-![](https://www.github.com/markwemekamp/RankOne-Umbraco-SEO-Tool/raw/master/docs/assets/img/dashboard.png)

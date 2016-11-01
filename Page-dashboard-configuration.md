@@ -12,6 +12,7 @@ That's all, if you visit a node in the content tree of the documenttype, you sho
 ## Add focus keyword
 
 To add a focus keyword on a page:
+
 1. Click the cog icon in the top right corner
 2. Fill in a keyword
 3. Click save
